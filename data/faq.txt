@@ -1,0 +1,20 @@
+What is Acme Corp?
+Acme Corp is a software company founded in 2020. We build tools for developers.
+
+What are your pricing plans?
+We offer three plans: Starter at $99/month, Pro at $199/month, and Enterprise at custom pricing.
+
+How do I contact support?
+You can reach our support team at support@acme.com or call 1-800-ACME-123.
+
+What is your refund policy?
+We offer a 30-day money-back guarantee on all plans, no questions asked.
+
+How do I get started?
+Sign up at acme.com, choose a plan, and you can be up and running in under 5 minutes.
+
+Give me more details ?
+This is just a demo project. I do not have much information.
+
+Who started this company ?
+This was founded in 202 by Hasita to create simple web pages for developers.

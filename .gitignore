@@ -1,0 +1,44 @@
+# Node dependencies
+node_modules/
+client/node_modules/
+
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+*.secret
+
+# Build / distribution artifacts
+.dist/
+dist/
+build/
+out/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Mac / OS files
+.DS_Store
+Thumbs.db
+
+# IDEs / editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Test caches
+coverage/
+.vitest/
+.vitest-cache/
+.pytest_cache/
+
+# Misc
+client/.cache/
